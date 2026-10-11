@@ -47,7 +47,7 @@ A interação será feita via terminal (console) e todas as informações estar�
 ├── exceptions/    ⮕ customização de exceções
 ├── model/         ⮕ classes Tarefa, TarefaPrioritaria
 ```
-Na etapa final, uma interface de texto (console) com um menu básico que permite a interação do usuário com o sistema: \
+Na etapa final, uma interface de texto (console) com um menu básico que permite a interação do usuário com o sistema:
 ```
 ===== GERENCIADOR DE TAREFAS =====
 1. Criar nova tarefa
